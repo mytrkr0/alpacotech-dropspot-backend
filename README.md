@@ -1,5 +1,6 @@
-
 # Alpacotech DropSpot Backend
+
+**Proje Başlangıç Tarihi:** 6 Kasım 2025 Perşembe 22:46
 
 Alpacotech DropSpot, kullanıcıların "drop" adı verilen zamanlanmış etkinliklere katılabildiği, bekleme listesine girebildiği ve hak kazandığında tek seferlik claim kodları alabildiği bir backend API sistemidir.
 
