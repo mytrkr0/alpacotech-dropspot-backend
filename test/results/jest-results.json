@@ -1,0 +1,527 @@
+{
+  "numFailedTestSuites": 0,
+  "numFailedTests": 0,
+  "numPassedTestSuites": 1,
+  "numPassedTests": 29,
+  "numPendingTestSuites": 0,
+  "numPendingTests": 0,
+  "numRuntimeErrorTestSuites": 0,
+  "numTodoTests": 0,
+  "numTotalTestSuites": 1,
+  "numTotalTests": 29,
+  "openHandles": [],
+  "snapshot": {
+    "added": 0,
+    "didUpdate": false,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0
+  },
+  "startTime": 1762620948642,
+  "success": false,
+  "testResults": [
+    {
+      "leaks": false,
+      "numFailingTests": 0,
+      "numPassingTests": 29,
+      "numPendingTests": 0,
+      "numTodoTests": 0,
+      "openHandles": [],
+      "perfStats": {
+        "end": 1762620956035,
+        "runtime": 7326,
+        "slow": true,
+        "start": 1762620948709
+      },
+      "skipped": false,
+      "snapshot": {
+        "added": 0,
+        "fileDeleted": false,
+        "matched": 0,
+        "unchecked": 0,
+        "uncheckedKeys": [],
+        "unmatched": 0,
+        "updated": 0
+      },
+      "testFilePath": "C:\\Users\\Yasin\\Desktop\\ME\\alpacotech\\alpacotech-dropspot-backend\\test\\api\\DropTest.ts",
+      "testResults": [
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Create Drop (Admin)"
+          ],
+          "duration": 2,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Create Drop (Admin) should create a new drop",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should create a new drop"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Create Drop (Admin)"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Create Drop (Admin) should fail to create drop with invalid dates",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to create drop with invalid dates"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Create Drop (Admin)"
+          ],
+          "duration": 173,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Create Drop (Admin) should fail to create drop without admin token",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to create drop without admin token"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Get Drop"
+          ],
+          "duration": 2,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Get Drop should get a drop by ID",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should get a drop by ID"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Get Drop"
+          ],
+          "duration": 216,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Get Drop should return 404 for non-existent drop",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should return 404 for non-existent drop"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Get Drops (List)"
+          ],
+          "duration": 994,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Get Drops (List) should get list of drops",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should get list of drops"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Get Drops (List)"
+          ],
+          "duration": 989,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Get Drops (List) should filter drops by status",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should filter drops by status"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Update Drop (Admin)"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Update Drop (Admin) should update a drop",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should update a drop"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Update Drop (Admin)"
+          ],
+          "duration": 133,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Update Drop (Admin) should fail to update drop without admin token",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to update drop without admin token"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Join Drop"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Join Drop should join a drop waitlist",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should join a drop waitlist"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Join Drop"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Join Drop should fail to join drop that has not started",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to join drop that has not started"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Join Drop"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Join Drop should fail to join same drop twice",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to join same drop twice"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Leave Drop"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Leave Drop should leave a drop waitlist",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should leave a drop waitlist"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Leave Drop"
+          ],
+          "duration": 133,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Leave Drop should fail to leave drop not in waitlist",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to leave drop not in waitlist"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Claim Drop"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Claim Drop should claim a drop",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should claim a drop"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Claim Drop"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Claim Drop should fail to claim drop before claim window opens",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to claim drop before claim window opens"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Claim Drop"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Claim Drop should fail to claim drop without being in waitlist",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to claim drop without being in waitlist"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Claim Drop"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Claim Drop should fail to claim same drop twice (idempotency)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to claim same drop twice (idempotency)"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Claim Drop"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Claim Drop should fail to claim when max claims reached (edge case)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to claim when max claims reached (edge case)"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Claim Drop"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Claim Drop should fail to join completed drop (edge case)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to join completed drop (edge case)"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Claim Drop"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Claim Drop should fail to claim already claimed drop (edge case)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to claim already claimed drop (edge case)"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Claim Drop"
+          ],
+          "duration": 131,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Claim Drop should handle invalid drop ID format (edge case)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should handle invalid drop ID format (edge case)"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Claim Drop"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Claim Drop should handle empty/null drop data (edge case)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should handle empty/null drop data (edge case)"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Claim Drop"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Claim Drop should handle boundary values for maxClaims (edge case)",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should handle boundary values for maxClaims (edge case)"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Get User Claim"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Get User Claim should get user claim for a drop",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should get user claim for a drop"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Get User Claim"
+          ],
+          "duration": 138,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Get User Claim should return 404 if user has not claimed",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should return 404 if user has not claimed"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Get Waitlist"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Get Waitlist should get waitlist for a drop",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should get waitlist for a drop"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Delete Drop (Admin)"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Delete Drop (Admin) should delete a drop",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should delete a drop"
+        },
+        {
+          "ancestorTitles": [
+            "Drop API Tests",
+            "Delete Drop (Admin)"
+          ],
+          "duration": 130,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "Drop API Tests Delete Drop (Admin) should fail to delete drop without admin token",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 0,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "should fail to delete drop without admin token"
+        }
+      ],
+      "failureMessage": null,
+      "memoryUsage": 524599296
+    }
+  ],
+  "wasInterrupted": false
+}
