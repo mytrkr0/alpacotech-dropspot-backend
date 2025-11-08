@@ -42,7 +42,7 @@
     "Storage": {
         "implementation": "mongodb",
         "host": "localhost",
-        "uri": "mongodb+srv://malcolm-admin:2O4KW0pRAbCaKHU4@alpacotech-dropspot.zvc6pma.mongodb.net/?appName=alpacotech-dropspot&readPreference=secondaryPreferred",
+        "uri": "<MONGODB_URI>",
         "port": 27017,
         "user": "tds-user",
         "password": "tds-password",
