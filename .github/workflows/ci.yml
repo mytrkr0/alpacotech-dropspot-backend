@@ -1,0 +1,41 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main, develop, master ]
+  pull_request:
+    branches: [ main, develop, master ]
+
+jobs:
+  build:
+    name: Build and Lint
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '22.9.0'
+        cache: 'npm'
+
+    - name: Install dependencies
+      run: npm ci
+
+    - name: Run ESLint
+      run: npm run eslint
+      continue-on-error: true
+
+    - name: Build project
+      run: npm run build:prod
+
+    - name: Verify build output
+      run: |
+        if [ ! -f "dist/start.js" ]; then
+          echo "Build failed: dist/start.js not found"
+          exit 1
+        fi
+        echo "Build successful (finished)"
+
