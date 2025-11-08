@@ -1,0 +1,47 @@
+{
+  "$id": "drop-create",
+  "title": "Create one Drop",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "sanitize": "mongo",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "description": {
+      "type": "string",
+      "sanitize": "mongo"
+    },
+    "startAt": {
+      "type": "string",
+      "format": "date-time",
+      "customType": "date",
+      "sanitize": "mongo"
+    },
+    "claimStartAt": {
+      "type": "string",
+      "format": "date-time",
+      "customType": "date",
+      "sanitize": "mongo"
+    },
+    "maxClaims": {
+      "type": "integer",
+      "sanitize": "mongo",
+      "minimum": 1
+    },
+    "status": {
+      "type": "string",
+      "sanitize": "mongo",
+      "enum": ["active", "completed", "cancelled"],
+      "default": "active"
+    }
+  },
+  "required": [
+    "title",
+    "startAt",
+    "claimStartAt",
+    "maxClaims"
+  ]
+}
+

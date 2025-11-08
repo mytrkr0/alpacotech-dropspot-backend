@@ -1,0 +1,14 @@
+{
+  "$id": "drop-join",
+  "title": "Join a Drop waitlist",
+  "type": "object",
+  "properties": {
+    "ID": {
+      "$ref": "common#/definitions/id"
+    }
+  },
+  "required": [
+    "ID"
+  ]
+}
+

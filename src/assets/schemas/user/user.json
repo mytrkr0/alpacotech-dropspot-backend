@@ -1,0 +1,72 @@
+{
+  "$id": "user",
+  "definitions": {
+    "id": {
+      "$ref": "common#/definitions/id"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100,
+      "sanitize": "mongo"
+    },
+    "surname": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100,
+      "sanitize": "mongo"
+    },
+    "email": {
+      "$ref": "common#/definitions/email"
+    },
+    "password": {
+      "type": "string",
+      "sanitize": "mongo",
+      "pattern": "(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!#@:;,%&=_<>\\/'\\$\\^\\*\\.\\?\\-\\+\\(\\)])(?=.{8,})"
+    },
+    "iNumber": {
+      "type": "string",
+      "sanitize": "mongo"
+    },
+    "image": {
+      "type": "string",
+      "sanitize": "mongo"
+    },
+    "mobile": {
+      "type": "string",
+      "sanitize": "mongo",
+      "pattern": "^|\\+?([0-9] ?){9,14}[0-9]$",
+      "nullable": true
+    },
+    "locale": {
+      "type": "string",
+      "sanitize": "mongo"
+    },
+    "phone": {
+      "type": "string",
+      "sanitize": "mongo",
+      "pattern": "^|\\+?([0-9] ?){9,14}[0-9]$",
+      "nullable": true
+    },
+    "status": {
+      "type": "string",
+      "sanitize": "mongo"
+    },
+    "role": {
+      "type": "string",
+      "sanitize": "mongo",
+      "enum": [
+        "A",
+        "B"
+      ]
+    },
+    "deleted": {
+      "type": "boolean",
+      "sanitize": "mongo"
+    },
+    "passwordWrongNbrTrials": {
+      "type": "number",
+      "sanitize": "mongo"
+    }
+  }
+}

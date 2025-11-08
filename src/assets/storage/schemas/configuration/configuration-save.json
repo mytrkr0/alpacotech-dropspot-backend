@@ -1,0 +1,285 @@
+{
+  "$id": "configuration-save",
+  "title": "e-Mobility Configuration",
+  "type": "object",
+  "properties": {
+    "Migration": {
+      "type": "object",
+      "properties": {
+        "active": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "active"
+      ]
+    },
+    "Crypto": {
+      "type": "object",
+      "properties": {
+        "key": {
+          "type": "string"
+        },
+        "algorithm": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "key",
+        "algorithm"
+      ]
+    },
+    "CentralSystemServer": {
+      "type": "object",
+      "properties": {
+        "protocol": {
+          "type": "string"
+        },
+        "host": {
+          "type": "string"
+        },
+        "port": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "protocol",
+        "host",
+        "port"
+      ]
+    },
+    "CentralSystemRestService": {
+      "type": "object",
+      "properties": {
+        "protocol": {
+          "type": "string",
+          "enum": [
+            "http",
+            "https"
+          ]
+        },
+        "host": {
+          "type": "string"
+        },
+        "port": {
+          "type": "integer"
+        },
+        "userTokenKey": {
+          "type": "string"
+        },
+        "userTokenLifetimeHours": {
+          "type": "integer"
+        },
+        "userDemoTokenLifetimeDays": {
+          "type": "integer"
+        },
+        "userTechnicalTokenLifetimeDays": {
+          "type": "integer"
+        },
+        "passwordWrongNumberOfTrial": {
+          "type": "integer"
+        },
+        "passwordBlockedWaitTimeMin": {
+          "type": "integer"
+        },
+        "captchaSecretKey": {
+          "type": "string"
+        },
+        "alternativeCaptchaSecretKey": {
+          "type": "string"
+        },
+        "captchaScore": {
+          "type": "number"
+        },
+        "debug": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "protocol",
+        "host",
+        "port",
+        "userTokenKey",
+        "userTokenLifetimeHours",
+        "userDemoTokenLifetimeDays",
+        "userTechnicalTokenLifetimeDays",
+        "passwordWrongNumberOfTrial",
+        "passwordBlockedWaitTimeMin",
+        "captchaSecretKey",
+        "captchaScore"
+      ]
+    },
+    "CentralSystemFrontEnd": {
+      "type": "object",
+      "properties": {
+        "protocol": {
+          "type": "string",
+          "enum": [
+            "http",
+            "https"
+          ]
+        },
+        "host": {
+          "type": "string"
+        },
+        "port": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "protocol",
+        "host",
+        "port"
+      ]
+    },
+    "Storage": {
+      "type": "object",
+      "properties": {
+        "implementation": {
+          "type": "string",
+          "enum": [
+            "mongodb"
+          ]
+        },
+        "uri": {
+          "type": "string"
+        },
+        "poolSize": {
+          "type": "integer"
+        },
+        "minPoolSize": {
+          "type": "integer"
+        },
+        "maxPoolSize": {
+          "type": "integer"
+        },
+        "debug": {
+          "type": "boolean"
+        },
+        "readPreference": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "implementation",
+        "uri"
+      ]
+    },
+    "Axios": {
+      "type": "object",
+      "properties": {
+        "retries": {
+          "type": "integer"
+        },
+        "timeoutSecs": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "retries",
+        "timeoutSecs"
+      ]
+    },
+    "Authorization": {
+      "type": "object",
+      "properties": {
+        "debug": {
+          "type": "boolean"
+        }
+      }
+    },
+    "AsyncTask": {
+      "type": "object",
+      "properties": {
+        "active": {
+          "type": "boolean"
+        },
+        "nbrTasksInParallel": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "active",
+        "nbrTasksInParallel"
+      ]
+    },
+    "Scheduler": {
+      "type": "object",
+      "properties": {
+        "active": {
+          "type": "boolean"
+        },
+        "tasks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "active": {
+                "type": "boolean"
+              },
+              "periodicity": {
+                "type": "string"
+              },
+              "config": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "name",
+              "active",
+              "periodicity"
+            ]
+          }
+        }
+      },
+      "required": [
+        "active",
+        "tasks"
+      ]
+    },
+    "Trace": {
+      "type": "object",
+      "properties": {
+        "traceIngressHttp": {
+          "type": "boolean"
+        },
+        "traceEgressHttp": {
+          "type": "boolean"
+        },
+        "traceDatabase": {
+          "type": "boolean"
+        },
+        "traceNotification": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "traceIngressHttp",
+        "traceEgressHttp",
+        "traceDatabase",
+        "traceNotification"
+      ]
+    },
+    "Logging": {
+      "type": "object",
+      "properties": {
+        "logLevel": {
+          "type": "string",
+          "enum": [
+            "NONE",
+            "D",
+            "I",
+            "W",
+            "E"
+          ]
+        }
+      },
+      "required": [
+        "logLevel"
+      ]
+    }
+  }
+}

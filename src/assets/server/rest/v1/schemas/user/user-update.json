@@ -1,0 +1,46 @@
+{
+  "$id": "user-update",
+  "title": "Update a User",
+  "type": "object",
+  "properties": {
+    "id": {
+      "$ref": "user#/definitions/id"
+    },
+    "name": {
+      "$ref": "user#/definitions/name"
+    },
+    "surname": {
+      "$ref": "user#/definitions/surname"
+    },
+    "email": {
+      "$ref": "user#/definitions/email"
+    },
+    "iNumber": {
+      "$ref": "user#/definitions/iNumber"
+    },
+    "image": {
+      "$ref": "user#/definitions/image"
+    },
+    "mobile": {
+      "$ref": "user#/definitions/mobile"
+    },
+    "locale": {
+      "$ref": "user#/definitions/locale"
+    },
+    "password": {
+      "$ref": "user#/definitions/password"
+    },
+    "phone": {
+      "$ref": "user#/definitions/phone"
+    },
+    "status": {
+      "$ref": "user#/definitions/status"
+    },
+    "role": {
+      "$ref": "user#/definitions/role"
+    }
+  },
+  "required": [
+    "id"
+  ]
+}
