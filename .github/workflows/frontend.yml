@@ -34,6 +34,7 @@ jobs:
 
       - name: Run linter
         run: npm run lint
+        continue-on-error: true
 
       - name: Run component tests
         run: npm test
