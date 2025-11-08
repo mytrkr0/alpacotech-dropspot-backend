@@ -371,7 +371,7 @@ jobs:
       - name: Verify build output
         run: |
           if [ ! -f "dist/start.js" ]; then
-            echo "❌ Build failed: dist/start.js not found"
+            echo "Build failed: dist/start.js not found"
             exit 1
           fi
           echo "Build successful"
