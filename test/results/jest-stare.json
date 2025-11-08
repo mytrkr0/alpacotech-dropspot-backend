@@ -1,0 +1,11 @@
+{
+  "resultDir": "test/results/",
+  "reportTitle": "Unit Tests Report",
+  "reportHeadline": "alpacotech-dropspot-backend",
+  "jestStareConfigJson": "jest-stare.json",
+  "jestGlobalConfigJson": "globalStuff.json",
+  "log": true,
+  "additionalResultsProcessors": [],
+  "resultHtml": "index.html",
+  "resultJson": "jest-results.json"
+}

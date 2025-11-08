@@ -1,0 +1,89 @@
+{
+  "bail": 0,
+  "changedFilesWithAncestor": false,
+  "ci": false,
+  "collectCoverage": false,
+  "collectCoverageFrom": [],
+  "coverageDirectory": "C:\\Users\\Yasin\\Desktop\\ME\\alpacotech\\alpacotech-dropspot-backend\\test\\coverage",
+  "coverageProvider": "v8",
+  "coverageReporters": [
+    "lcov"
+  ],
+  "detectLeaks": false,
+  "detectOpenHandles": false,
+  "errorOnDeprecated": false,
+  "expand": false,
+  "findRelatedTests": false,
+  "forceExit": true,
+  "json": false,
+  "lastCommit": false,
+  "listTests": false,
+  "logHeapUsage": true,
+  "maxConcurrency": 5,
+  "maxWorkers": 1,
+  "noStackTrace": false,
+  "nonFlagArgs": [
+    "test/api/DropTest.ts"
+  ],
+  "notify": false,
+  "notifyMode": "failure-change",
+  "onlyChanged": false,
+  "onlyFailures": false,
+  "openHandlesTimeout": 1000,
+  "passWithNoTests": false,
+  "projects": [],
+  "reporters": [
+    [
+      "default",
+      {}
+    ],
+    [
+      "C:\\Users\\Yasin\\Desktop\\ME\\alpacotech\\alpacotech-dropspot-backend\\test\\JestReporter.js",
+      {}
+    ],
+    [
+      "C:\\Users\\Yasin\\Desktop\\ME\\alpacotech\\alpacotech-dropspot-backend\\node_modules\\jest-html-reporter\\dist\\index.js",
+      {
+        "pageTitle": "Unit Tests Report",
+        "append": false,
+        "includeConsoleLog": true,
+        "includeFailureMsg": true,
+        "includeSuiteFailure": true,
+        "outputPath": "./test/results/test-report.html"
+      }
+    ],
+    [
+      "C:\\Users\\Yasin\\Desktop\\ME\\alpacotech\\alpacotech-dropspot-backend\\node_modules\\jest-stare\\lib\\index.js",
+      {
+        "resultDir": "test/results/",
+        "reportTitle": "Unit Tests Report",
+        "reportHeadline": "alpacotech-dropspot-backend",
+        "jestStareConfigJson": "jest-stare.json",
+        "jestGlobalConfigJson": "globalStuff.json",
+        "log": true,
+        "additionalResultsProcessors": [],
+        "resultHtml": "index.html",
+        "resultJson": "jest-results.json"
+      }
+    ]
+  ],
+  "rootDir": "C:\\Users\\Yasin\\Desktop\\ME\\alpacotech\\alpacotech-dropspot-backend\\test",
+  "runTestsByPath": false,
+  "seed": -2123899085,
+  "silent": true,
+  "skipFilter": false,
+  "snapshotFormat": {
+    "escapeString": false,
+    "printBasicPrototype": false
+  },
+  "testFailureExitCode": 1,
+  "testPathPattern": "test\\\\api\\\\DropTest.ts",
+  "testSequencer": "C:\\Users\\Yasin\\Desktop\\ME\\alpacotech\\alpacotech-dropspot-backend\\node_modules\\@jest\\test-sequencer\\build\\index.js",
+  "updateSnapshot": "new",
+  "useStderr": false,
+  "verbose": true,
+  "watch": false,
+  "watchAll": false,
+  "watchman": true,
+  "workerThreads": false
+}
