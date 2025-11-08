@@ -1,0 +1,17 @@
+{
+  "$id": "drop-waitlist",
+  "title": "Get Drop waitlist",
+  "type": "object",
+  "properties": {
+    "ID": {
+      "$ref": "common#/definitions/id"
+    },
+    "ProjectFields": {
+      "$ref": "common#/definitions/projectFields"
+    }
+  },
+  "required": [
+    "ID"
+  ]
+}
+

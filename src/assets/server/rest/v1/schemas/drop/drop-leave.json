@@ -1,0 +1,14 @@
+{
+  "$id": "drop-leave",
+  "title": "Leave a Drop waitlist",
+  "type": "object",
+  "properties": {
+    "ID": {
+      "$ref": "common#/definitions/id"
+    }
+  },
+  "required": [
+    "ID"
+  ]
+}
+

@@ -1,0 +1,45 @@
+{
+  "$id": "users-get",
+  "title": "Get Users",
+  "type": "object",
+  "properties": {
+    "UserID": {
+      "$ref": "common#/definitions/ids"
+    },
+    "Role": {
+      "type": "string",
+      "sanitize": "mongo",
+      "pattern": "^[SABD](\\|[SABD])*$"
+    },
+    "Status": {
+      "type": "string",
+      "sanitize": "mongo",
+      "pattern": "^[PAIBL](\\|[PAIBL])*$"
+    },
+    "Search": {
+      "$ref": "common#/definitions/search"
+    },
+    "SortFields": {
+      "$ref": "common#/definitions/sortFields"
+    },
+    "Limit": {
+      "$ref": "common#/definitions/limit"
+    },
+    "Skip": {
+      "$ref": "common#/definitions/skip"
+    },
+    "OnlyRecordCount": {
+      "$ref": "common#/definitions/onlyRecordCount"
+    },
+    "ProjectFields": {
+      "$ref": "common#/definitions/projectFields"
+    },
+    "WithAuth": {
+      "$ref": "common#/definitions/withAuth",
+      "default": true
+    }
+  },
+  "required": [
+    "Limit"
+  ]
+}

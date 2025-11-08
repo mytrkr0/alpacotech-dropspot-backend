@@ -1,0 +1,42 @@
+{
+    "general": {
+        "changedBy": "Değiştiren",
+        "changedOn": "Değiştirilme Tarihi",
+        "createdOn": "Oluşturulma Tarihi",
+        "date": "Tarih",
+        "endDate": "Bitiş Tarihi",
+        "endTime": "Bitiş Saati",
+        "invalidDate": "Geçersiz Tarih",
+        "invalidTime": "Geçersiz Saat",
+        "latitude": "Enlem",
+        "longitude": "Boylam",
+        "month": "Ay",
+        "name": "İsim",
+        "startDate": "Başlangıç Tarihi",
+        "startTime": "Başlangıç Saati",
+        "time": "Saat",
+        "value": "Değer",
+        "year": "Yıl"
+    },
+    "loggings": {
+        "action": "İşlem",
+        "host": "Sunucu",
+        "level": "Seviye",
+        "message": "Mesaj",
+        "method": "Metod",
+        "module": "Modül",
+        "process": "İşlem",
+        "source": "Kaynak",
+        "type": "Tip"
+    },
+    "users": {
+        "email": "E-posta",
+        "eulaAcceptedOn": "Kullanım Şartları Kabul Tarihi",
+        "surname": "Ad",
+        "id": "ID",
+        "role": "Rol",
+        "status": "Durum",
+        "user": "Kullanıcı",
+        "userID": "Kullanıcı ID"
+    }
+}
