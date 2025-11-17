@@ -1,0 +1,38 @@
+version: 2
+updates:
+  # 1) Backend – Node.js (root)
+  - package-ecosystem: "npm"
+    directory: "/"            # backend package.json burada
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+    commit-message:
+      prefix: "deps"
+      include: "scope"
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    open-pull-requests-limit: 10
+  # 2) Frontend – Next.js
+  - package-ecosystem: "npm"
+    directory: "/frontend"    # Next.js package.json burada
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+    commit-message:
+      prefix: "deps"
+      include: "scope"
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    open-pull-requests-limit: 10
+  # 3) GitHub Actions
+  - package-ecosystem: "github-actions"
+    directory: "/"            # workflows burada
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "gha"
+      include: "scope"
